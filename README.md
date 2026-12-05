@@ -6,6 +6,8 @@ A configurable sunrise over a curved planetary horizon, built with **Compose Mul
 
 Horizon Bloom combines atmospheric light, a glowing sun, aurora, stars, clouds, and subtle lens effects in a single Compose scene. Drag to shift the view; tap to trigger an aurora glow. Every effect can be adjusted independently.
 
+> **License:** [Strict No-AI Software License](LICENSE) for current source and future releases. Free non-AI commercial and non-commercial use; all AI-related use requires separate written authorization. Previously published releases retain their original licenses.
+
 > **Latest release:** [`v0.1.1`](https://github.com/Velord/HorizonBloom/tree/v0.1.1) · [Core on Maven Central](https://central.sonatype.com/artifact/io.github.velord.horizonbloom/core/0.1.1) · [Demo on Maven Central](https://central.sonatype.com/artifact/io.github.velord.horizonbloom/demo/0.1.1).
 
 [![Horizon Bloom animated Dawn, Twilight, Aurora, and custom scenes](docs/media/horizon-presets.gif)](docs/media/horizon-presets.mp4)
@@ -193,7 +195,13 @@ Set `interactive = false` to disable tap and drag input. See the [effect referen
 
 ## License
 
-[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+Current Horizon Bloom source is distributed under the [Strict No-AI Software License](LICENSE).
+
+Commercial and non-commercial non-AI use is permitted. All AI and machine learning usage is expressly prohibited without separate written authorization, including training, inference, AI-assisted development, code review, dataset collection, and local or cloud-based AI processing. All text and data mining rights are expressly reserved. The copyright holder expressly withholds consent to AI-related usage by hosting providers, including GitHub, Microsoft, and their affiliates.
+
+AI licensing inquiries: [Velord](https://github.com/Velord).
+
+Previously published versions, including `0.1.0` and `0.1.1`, retain their original Apache 2.0 license; this change does not revoke earlier grants. Third-party materials, including the Gradle wrapper, remain under their respective licenses. The [Apache 2.0 text](docs/licenses/Apache-2.0.txt) is retained for applicable third-party materials.
 Source and demo are in this repository. The `:horizon-bloom` and `:demo`
 modules are published on Maven Central. See the
 [publishing guide](docs/PUBLISHING.md) for the release process.

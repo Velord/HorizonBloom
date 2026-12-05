@@ -46,8 +46,8 @@ mavenPublishing {
         url = "https://github.com/Velord/HorizonBloom"
         licenses {
             license {
-                name = "The Apache License, Version 2.0"
-                url = "https://www.apache.org/licenses/LICENSE-2.0.txt"
+                name = "Strict No-AI Software License"
+                url = "https://github.com/Velord/HorizonBloom/blob/main/LICENSE"
                 distribution = "repo"
             }
         }

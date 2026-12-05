@@ -12,6 +12,10 @@ contains only the renderer under the legacy Maven coordinates. The demo applicat
 `:demo-desktop`, and `:demo-ios`) are not published to Maven Central.
 A `demo` dependency must resolve the matching `core` version transitively.
 
+The current source and future releases use the [Strict No-AI Software License](../LICENSE).
+Previously published releases retain their original Apache 2.0 terms. Verify that
+Maven Central accepts the new custom license metadata before publishing a new release.
+
 ## One-time publisher setup
 
 1. Create an account at https://central.sonatype.com/.
@@ -54,7 +58,7 @@ planned release:
 ./gradlew :demo:checkPomFileForKotlinMultiplatformPublication
 ```
 
-Review both generated Kotlin Multiplatform POMs, including the Apache 2.0 license,
+Review both generated Kotlin Multiplatform POMs, including the Strict No-AI Software License,
 developer, SCM metadata, group `io.github.velord.horizonbloom`, and distinct
 artifact IDs `core` and `demo`. Check that `demo` depends on the matching
 `core` version. Supply your approved public contact in the private
